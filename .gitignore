@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Datasets
+dataset/
+data/
+datasets/
+HAM10000_images_part_1/
+HAM10000_images_part_2/
+HAM10000_metadata.csv
+
+# Images (dataset elements, keep source assets if necessary)
+*.jpg
+*.jpeg
+*.png
+!public/*.png
+!public/*.jpg
+!public/*.jpeg
+!src/assets/*.png
+!src/assets/*.jpg
+!src/assets/*.jpeg
+
+# Local Data/History
+training_history.png
+allfiles.txt
+
+# Model files
+*.h5
+*.pt
+*.pth
+*.ckpt
+backend/model.h5
+
+# Python 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv/
+env/
+.env
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
